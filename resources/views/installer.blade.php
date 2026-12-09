@@ -174,7 +174,7 @@ createApp({
 
         const statusLabels = {
             1: 'Creating Database Schema...',
-            2: 'Seeding demo data...',
+            2: 'Seeding data...',
         };
         const statusLabel = computed(() => statusLabels[currentStep.value] || 'Processing...');
 

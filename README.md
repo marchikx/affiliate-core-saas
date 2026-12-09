@@ -78,7 +78,7 @@ affiliate-core-saas/
 ├── bootstrap/                  # Laravel 11 app bootstrap
 ├── database/
 │   ├── migrations/             # 8 migration files
-│   └── seeders/                # Optional demo data (tenant, affiliates, sample metrics)
+│   └── seeders/                # Optional seed data (tenant, affiliates, metrics)
 ├── public/js/                  # Vanilla JS tracking pixel
 ├── resources/
 │   ├── css/                    # Tailwind entry point

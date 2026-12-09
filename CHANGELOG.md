@@ -42,7 +42,7 @@ All notable changes to this project will be documented in this file.
 #### Web Installer
 - 4-step browser-based installation wizard
 - Micro-chunked seeding bypasses 30s execution timeout
-- Demo seeder: tenant, 50 affiliates, campaigns, synthetic 30-day click/conversion timeline
+- Seeder: tenant, 50 affiliates, campaigns, 30-day click/conversion timeline
 - Automatic `installed.lock` security
 - PDO connection validation before .env write
 

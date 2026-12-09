@@ -20,7 +20,7 @@ use Illuminate\Support\Str;
 class DatabaseSeeder extends Seeder
 {
     /**
-     * Seeds a demo tenant, users, campaigns, links, and a 30-day synthetic metrics timeline.
+     * Seeds a tenant, users, campaigns, links, and a 30-day metrics timeline.
      */
     public function run(): void
     {
@@ -150,7 +150,7 @@ class DatabaseSeeder extends Seeder
     }
 
     /**
-     * Builds a 30-day synthetic click/conversion series for dashboard charts (demo only).
+     * Builds a 30-day click/conversion series for dashboard charts.
      */
     private function generateDemoTimeline(
         Tenant $tenant,

@@ -48,7 +48,7 @@ affiliate-core-saas/
 │   │   └── 000007_create_payouts_table.php
 │   │
 │   └── seeders/
-│       └── DatabaseSeeder.php                # Demo tenant, users, campaigns, synthetic metrics
+│       └── DatabaseSeeder.php                # Seed tenant, users, campaigns, metrics
 │
 ├── public/
 │   └── js/
