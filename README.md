@@ -6,8 +6,6 @@
 **Stack:** Laravel 11 · PHP 8.2+ · Vue 3 · Inertia.js · Tailwind CSS  
 **Architecture:** Zero-Dependency, Single-Database Multi-Tenant  
 
-**Suggested GitHub topics:** `laravel`, `saas`, `affiliate-marketing`, `multi-tenant`, `vue3`, `inertiajs`, `tailwindcss`, `php`
-
 ---
 
 ## What / for whom
